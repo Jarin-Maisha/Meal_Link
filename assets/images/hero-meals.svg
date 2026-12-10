@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" role="img" aria-label="MealLink Meal Planning Illustration">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f5ee"/>
+      <stop offset="100%" stop-color="#fff4eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="500" height="360" rx="28" fill="url(#bgGrad)"/>
+  <rect x="44" y="48" width="248" height="284" rx="20" fill="#ffffff" stroke="#d9e7df" stroke-width="2"/>
+  <rect x="64" y="72" width="120" height="14" rx="7" fill="#1b7a58"/>
+  <rect x="64" y="98" width="180" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="64" y="130" width="56" height="46" rx="10" fill="#e8f5ee" stroke="#1b7a58" stroke-width="1.5"/>
+  <rect x="132" y="130" width="56" height="46" rx="10" fill="#fff4eb" stroke="#e07a32" stroke-width="1.5"/>
+  <rect x="200" y="130" width="56" height="46" rx="10" fill="#f1f5f9"/>
+  <rect x="64" y="190" width="56" height="46" rx="10" fill="#f1f5f9"/>
+  <rect x="132" y="190" width="56" height="46" rx="10" fill="#e8f5ee" stroke="#1b7a58" stroke-width="1.5"/>
+  <rect x="200" y="190" width="56" height="46" rx="10" fill="#fff4eb" stroke="#e07a32" stroke-width="1.5"/>
+  <rect x="64" y="256" width="192" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="80" y="274" width="110" height="10" rx="5" fill="#1b7a58"/>
+  <circle cx="386" cy="145" r="82" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <circle cx="386" cy="145" r="62" fill="#fff9f2" stroke="#e07a32" stroke-width="3"/>
+  <ellipse cx="368" cy="136" rx="22" ry="15" fill="#1b7a58" opacity="0.85"/>
+  <ellipse cx="406" cy="152" rx="20" ry="14" fill="#e07a32" opacity="0.85"/>
+  <circle cx="384" cy="166" r="14" fill="#f59e0b" opacity="0.85"/>
+  <rect x="316" y="246" width="160" height="86" rx="16" fill="#1b7a58"/>
+  <rect x="336" y="268" width="90" height="10" rx="5" fill="#ffffff"/>
+  <rect x="336" y="288" width="118" height="8" rx="4" fill="#a7f3d0"/>
+  <rect x="336" y="306" width="76" height="8" rx="4" fill="#a7f3d0"/>
+</svg>

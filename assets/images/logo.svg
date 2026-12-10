@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MealLink Logo">
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#1b7a58"/>
+  <circle cx="32" cy="34" r="17" fill="#ffffff"/>
+  <circle cx="32" cy="34" r="12" fill="none" stroke="#e07a32" stroke-width="2.5"/>
+  <path d="M24 27c2-4 7-6 12-5-2 4-6 7-11 7z" fill="#1b7a58"/>
+  <path d="M32 31v10M27 36h10" stroke="#1b7a58" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

@@ -91,15 +91,22 @@ function initDemoLoginButtons() {
 function initRegistrationRoleToggle() {
     const roleSelect = document.getElementById('registerRole');
     const restaurantGroup = document.getElementById('restaurantFields');
+    const staffGroup = document.getElementById('staffFields');
     const restaurantNameInput = document.getElementById('restaurantName');
 
-    if (!roleSelect || !restaurantGroup) {
+    if (!roleSelect) {
         return;
     }
 
     const syncVisibility = () => {
         const isRestaurant = roleSelect.value === 'restaurant';
-        restaurantGroup.classList.toggle('hidden', !isRestaurant);
+        const isStaff = roleSelect.value === 'staff';
+        if (restaurantGroup) {
+            restaurantGroup.classList.toggle('hidden', !isRestaurant);
+        }
+        if (staffGroup) {
+            staffGroup.classList.toggle('hidden', !isStaff);
+        }
         if (restaurantNameInput) {
             restaurantNameInput.required = isRestaurant;
         }

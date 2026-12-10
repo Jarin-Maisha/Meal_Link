@@ -97,7 +97,7 @@ require_once __DIR__ . '/includes/navbar.php';
                 </div>
 
                 <?php if (!empty($restaurants)): ?>
-                    <div class="form-group full-span">
+                    <div class="form-group full-span hidden" id="staffFields">
                         <label for="staffRestaurantId" class="form-label">Assigned Restaurant (for Staff accounts)</label>
                         <select id="staffRestaurantId" name="staff_restaurant_id" class="form-control">
                             <?php foreach ($restaurants as $r): ?>

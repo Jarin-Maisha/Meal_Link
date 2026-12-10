@@ -412,6 +412,12 @@
     gap: 0.4rem;
 }
 
+.card-header .form-control,
+.inline-form .form-control {
+    width: auto;
+    min-width: 150px;
+}
+
 /* Tracking Timeline */
 .status-steps {
     display: flex;

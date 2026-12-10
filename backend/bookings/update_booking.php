@@ -33,6 +33,10 @@ if ($user['role'] === 'customer') {
          WHERE id = ? AND customer_id = ? AND booking_status IN ('pending', 'confirmed')"
     );
     $stmt->execute([$bookingId, $user['id']]);
+    if ($stmt->rowCount() > 0) {
+        $payVoid = $pdo->prepare("UPDATE payments SET payment_status = 'failed' WHERE booking_id = ? AND payment_status = 'pending'");
+        $payVoid->execute([$bookingId]);
+    }
     setFlash($stmt->rowCount() > 0 ? 'success' : 'warning', $stmt->rowCount() > 0 ? 'Booking cancelled.' : 'Only pending or confirmed bookings can be cancelled.');
     redirectTo($redirectTarget, $basePath);
 }
@@ -59,5 +63,9 @@ if ($newStatus === 'confirmed') {
 }
 
 $stmt->execute([$bookingId, $restaurantId]);
+if ($stmt->rowCount() > 0 && $newStatus === 'cancelled') {
+    $payVoid = $pdo->prepare("UPDATE payments SET payment_status = 'failed' WHERE booking_id = ? AND payment_status = 'pending'");
+    $payVoid->execute([$bookingId]);
+}
 setFlash($stmt->rowCount() > 0 ? 'success' : 'warning', $stmt->rowCount() > 0 ? 'Booking marked as ' . $newStatus . '.' : 'Booking could not be updated.');
 redirectTo($redirectTarget, $basePath);
